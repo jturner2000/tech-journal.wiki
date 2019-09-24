@@ -3,7 +3,3 @@
 ## Course Journal.
 
 * [[SYS255]]
-
-***
-
-# Topics
