@@ -1,5 +1,6 @@
-# Welcome to the tech-journal wiki!
+# Jess' Tech Journal.
 
-## Course Journal.
+## Course Journals
 
 * [[SYS255]]
+* [[SYS265]]
